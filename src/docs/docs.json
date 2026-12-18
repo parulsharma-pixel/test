@@ -1,0 +1,342 @@
+{
+  "components": [
+    {
+      "name": "Icon",
+      "what": "One icon component with a variant for each icon. Swap icons inside buttons, inputs and alerts with the Icon property.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Alongside a label, or alone in an icon button with an accessible name."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Decoration with no meaning, or icons that need a legend."
+        },
+        {
+          "label": "Variants",
+          "text": "name: plus, check, x, minus, chevron-down, chevron-right, arrow-right, search, info, circle-alert, circle-check, triangle-alert, mail, user, trash-2, eye, calendar, house, star, heart, menu, loader-circle."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Icon-only controls need an aria-label. Decorative icons get aria-hidden."
+        },
+        {
+          "label": "Code",
+          "text": "<Mail className=\"size-4\" />"
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "what": "Starts an action: save, send, delete, open.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "One primary button per area; secondary, outline or ghost for the rest."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Navigation to another page (use a link), or more than one primary in a group."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, secondary, outline, ghost, destructive, link, brand. size: sm, default, lg, icon. state: default, hover, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Real <button>; visible focus ring; icon-only buttons need an aria-label; label says what happens."
+        },
+        {
+          "label": "Code",
+          "text": "<Button variant=\"outline\" size=\"sm\">Save changes</Button>"
+        }
+      ]
+    },
+    {
+      "name": "Input",
+      "what": "A single line of text: name, email, search.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Short free text. Pair it with a Label (see Field)."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Long text (use a textarea) or fixed choices (use Select)."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, focus, error, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Always has a label; error text linked with aria-describedby; never rely on colour alone for errors."
+        },
+        {
+          "label": "Code",
+          "text": "<Input type=\"email\" placeholder=\"you@example.com\" />"
+        }
+      ]
+    },
+    {
+      "name": "Field",
+      "what": "Label, input and help or error text, stacked and spaced the same everywhere.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Every form question."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Placeholder text as the only label."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, error."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Label is tied to the input with htmlFor; error message announced with aria-invalid + aria-describedby."
+        },
+        {
+          "label": "Code",
+          "text": "<Label htmlFor=\"email\">Email</Label><Input id=\"email\" /><p className=\"text-muted-foreground\">…</p>"
+        }
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "what": "Turns one option on or off, or picks several from a list.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Independent choices and consent boxes."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Choosing one of several (use radio) or settings that apply at once (use Switch)."
+        },
+        {
+          "label": "Variants",
+          "text": "checked: false, true. state: default, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Clickable label; Space toggles; checked state announced."
+        },
+        {
+          "label": "Code",
+          "text": "<Checkbox id=\"terms\" /> <Label htmlFor=\"terms\">Accept terms</Label>"
+        }
+      ]
+    },
+    {
+      "name": "Badge",
+      "what": "A small label for status or a count.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Status (New, Paid, Failed), tags, counts."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Actions: badges are not buttons."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, secondary, outline, destructive, brand, success, warning, info."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Text must make sense on its own; colour is a hint, not the message."
+        },
+        {
+          "label": "Code",
+          "text": "<Badge variant=\"secondary\">New</Badge>"
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "what": "A surface that groups related content and actions.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Dashboard tiles, settings groups, list items with actions."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Cards inside cards, or a single line of text."
+        },
+        {
+          "label": "Variants",
+          "text": "One component."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Use a heading inside for structure; don’t make the whole card clickable when it holds buttons."
+        },
+        {
+          "label": "Code",
+          "text": "<Card><CardHeader><CardTitle>…</CardTitle></CardHeader><CardContent>…</CardContent></Card>"
+        }
+      ]
+    },
+    {
+      "name": "Alert",
+      "what": "A message on the page about something important.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Errors on a form, warnings before an action, success after one."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Short-lived feedback (use a toast) or marketing banners."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, destructive, success, warning, info."
+        },
+        {
+          "label": "Accessibility",
+          "text": "role=\"alert\" for urgent messages; icon plus words, never colour alone."
+        },
+        {
+          "label": "Code",
+          "text": "<Alert variant=\"destructive\"><AlertTitle>…</AlertTitle><AlertDescription>…</AlertDescription></Alert>"
+        }
+      ]
+    },
+    {
+      "name": "Select",
+      "what": "Pick one option from a list that opens.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Five or more fixed options."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Two or three options (use radio or tabs) or free text."
+        },
+        {
+          "label": "Variants",
+          "text": "state: closed, open, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Keyboard: arrows move, Enter picks, Esc closes; has a label."
+        },
+        {
+          "label": "Code",
+          "text": "<Select><SelectTrigger><SelectValue placeholder=\"Choose\" /></SelectTrigger>…</Select>"
+        }
+      ]
+    },
+    {
+      "name": "Switch",
+      "what": "Turns a setting on or off, right away.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Settings that apply immediately."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Form answers that are saved later (use Checkbox)."
+        },
+        {
+          "label": "Variants",
+          "text": "checked: false, true. state: default, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "role=\"switch\" with aria-checked; label says what it controls."
+        },
+        {
+          "label": "Code",
+          "text": "<Switch id=\"alerts\" /> <Label htmlFor=\"alerts\">Email alerts</Label>"
+        }
+      ]
+    },
+    {
+      "name": "Tabs",
+      "what": "Switch between views of the same thing without leaving the page.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "2 to 6 related views (Overview, Activity, Settings)."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Steps in a process, or navigation between pages."
+        },
+        {
+          "label": "Variants",
+          "text": "state: active, inactive."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Arrow keys move between tabs; active tab has aria-selected."
+        },
+        {
+          "label": "Code",
+          "text": "<Tabs defaultValue=\"overview\"><TabsList><TabsTrigger value=\"overview\">Overview</TabsTrigger>…"
+        }
+      ]
+    },
+    {
+      "name": "Dialog",
+      "what": "A window on top of the page that needs an answer before going on.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Confirming, or a short focused task."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Long forms or anything people need to compare with the page."
+        },
+        {
+          "label": "Variants",
+          "text": "One component."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Focus moves inside and is trapped; Esc closes; has a title."
+        },
+        {
+          "label": "Code",
+          "text": "<Dialog><DialogContent><DialogHeader><DialogTitle>…</DialogTitle></DialogHeader>…</DialogContent></Dialog>"
+        }
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "what": "A short hint that appears on hover or focus.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Explaining icon buttons or truncated text."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Anything people must read to finish a task, or on touch-only screens."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Opens on focus too; text is short; never holds links or buttons."
+        },
+        {
+          "label": "Code",
+          "text": "<Tooltip><TooltipTrigger>…</TooltipTrigger><TooltipContent>Copy</TooltipContent></Tooltip>"
+        }
+      ]
+    }
+  ]
+}
