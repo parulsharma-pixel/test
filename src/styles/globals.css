@@ -5,6 +5,18 @@
 /* Dark mode is switched by putting class="dark" on <html>. */
 @custom-variant dark (&:is(.dark *));
 
+/* Sidebar colours borrow your colour jobs, the same as the Figma Sidebar page. */
+@theme inline {
+  --color-sidebar: var(--muted);
+  --color-sidebar-foreground: var(--foreground);
+  --color-sidebar-primary: var(--primary);
+  --color-sidebar-primary-foreground: var(--primary-foreground);
+  --color-sidebar-accent: var(--accent);
+  --color-sidebar-accent-foreground: var(--accent-foreground);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--ring);
+}
+
 /* Focus: a ring with a gap, same as Figma. */
 @utility focus-ring {
   outline: var(--stroke-ring) solid var(--ring);

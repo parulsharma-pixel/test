@@ -14,7 +14,7 @@
         },
         {
           "label": "Variants",
-          "text": "name: plus, check, x, minus, chevron-down, chevron-right, arrow-right, search, info, circle-alert, circle-check, triangle-alert, mail, user, trash-2, eye, calendar, house, star, heart, menu, loader-circle."
+          "text": "name: plus, check, x, minus, chevron-down, chevron-right, arrow-right, search, info, circle-alert, circle-check, triangle-alert, mail, user, trash-2, eye, calendar, house, star, heart, menu, loader-circle, chevron-left, chevron-up, ellipsis, chevrons-up-down, settings, bold, italic, copy, log-out, file-text, inbox, folder, panel-left, grip-vertical, circle."
         },
         {
           "label": "Accessibility",
@@ -335,6 +335,708 @@
         {
           "label": "Code",
           "text": "<Tooltip><TooltipTrigger>…</TooltipTrigger><TooltipContent>Copy</TooltipContent></Tooltip>"
+        }
+      ]
+    },
+    {
+      "name": "Textarea",
+      "what": "A box for longer text, several lines tall.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Notes, messages, descriptions."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "One-line answers (use Input)."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, focus, error, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Always has a label; error text is linked with aria-describedby."
+        },
+        {
+          "label": "Code",
+          "text": "<Textarea placeholder=\"Write a note…\" />"
+        }
+      ]
+    },
+    {
+      "name": "Radio group",
+      "what": "Pick exactly one option from a short list, all visible.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "2 to 5 options where people should see every choice."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Many options (use Select) or several answers (use Checkbox)."
+        },
+        {
+          "label": "Variants",
+          "text": "checked: false, true. state: default, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Arrow keys move between options; the group has a name."
+        },
+        {
+          "label": "Code",
+          "text": "<RadioGroup defaultValue=\"monthly\"><RadioGroupItem value=\"monthly\" id=\"m\" /><Label htmlFor=\"m\">Monthly</Label></RadioGroup>"
+        }
+      ]
+    },
+    {
+      "name": "Label",
+      "what": "The name of a form control. Clicking it focuses the control.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Above inputs and selects, beside checkboxes and switches."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Placeholder text instead of a label."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Connected to its control with htmlFor and id."
+        },
+        {
+          "label": "Code",
+          "text": "<Label htmlFor=\"email\">Email</Label>"
+        }
+      ]
+    },
+    {
+      "name": "Separator",
+      "what": "A thin line that separates content.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Between groups in menus, lists and toolbars."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Between every item: spacing usually does the job."
+        },
+        {
+          "label": "Variants",
+          "text": "orientation: horizontal, vertical."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Decorative by default; role=\"separator\" when it has meaning."
+        },
+        {
+          "label": "Code",
+          "text": "<Separator />"
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "what": "Grey placeholder shapes shown while content loads.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Lists, cards and profiles that take a moment to load."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Quick actions under a second, or as decoration."
+        },
+        {
+          "label": "Variants",
+          "text": "shape: text, circle, block."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Hide skeletons from screen readers; announce loading once with aria-busy."
+        },
+        {
+          "label": "Code",
+          "text": "<Skeleton className=\"h-16 w-240\" />"
+        }
+      ]
+    },
+    {
+      "name": "Spinner",
+      "what": "A turning circle that says something is working.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Inside a button while it saves, or beside a short loading message."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Whole pages (use Skeleton) or waits longer than a few seconds without words."
+        },
+        {
+          "label": "Variants",
+          "text": "size: default, lg."
+        },
+        {
+          "label": "Accessibility",
+          "text": "role=\"status\" with a label like \"Loading\"."
+        },
+        {
+          "label": "Code",
+          "text": "<Spinner />"
+        }
+      ]
+    },
+    {
+      "name": "Kbd",
+      "what": "Shows a keyboard key or shortcut.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Shortcuts in menus, tooltips and help text."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Anything that is not a key."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Real <kbd> element so screen readers say \"key\"."
+        },
+        {
+          "label": "Code",
+          "text": "<KbdGroup><Kbd>⌘</Kbd><Kbd>K</Kbd></KbdGroup>"
+        }
+      ]
+    },
+    {
+      "name": "Avatar",
+      "what": "A round picture of a person, with initials or an icon when there is no photo.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Owners, comments, team lists."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Logos or decorative pictures."
+        },
+        {
+          "label": "Variants",
+          "text": "size: sm, default, lg. type: initials, icon."
+        },
+        {
+          "label": "Accessibility",
+          "text": "The photo has alt text with the person’s name; initials are hidden from screen readers when the name is next to it."
+        },
+        {
+          "label": "Code",
+          "text": "<Avatar><AvatarImage src=\"…\" /><AvatarFallback>AM</AvatarFallback></Avatar>"
+        }
+      ]
+    },
+    {
+      "name": "Progress",
+      "what": "A bar that shows how far a task has got.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Uploads, imports and set-up steps with a known end."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Waits with no known length (use Spinner)."
+        },
+        {
+          "label": "Variants",
+          "text": "value: 0, 25, 50, 75, 100."
+        },
+        {
+          "label": "Accessibility",
+          "text": "role=\"progressbar\" with the value; say what is loading in words."
+        },
+        {
+          "label": "Code",
+          "text": "<Progress value={50} />"
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "what": "Drag to pick a number in a range.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Volume, budgets, filters where a rough value is fine."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Exact numbers (use Input)."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Arrow keys move the knob; it has a label and shows the value."
+        },
+        {
+          "label": "Code",
+          "text": "<Slider defaultValue={[50]} max={100} step={1} />"
+        }
+      ]
+    },
+    {
+      "name": "Toggle",
+      "what": "A button that stays pressed, like Bold in a text editor. Toggle group holds several.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Formatting bars and view switches."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Settings that save (use Switch)."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, outline. pressed: false, true. state: default, hover, focus, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "aria-pressed tells screen readers if it is on; icon-only toggles need a name."
+        },
+        {
+          "label": "Code",
+          "text": "<ToggleGroup type=\"multiple\"><ToggleGroupItem value=\"bold\" aria-label=\"Bold\"><BoldIcon /></ToggleGroupItem></ToggleGroup>"
+        }
+      ]
+    },
+    {
+      "name": "Accordion",
+      "what": "Sections that open one at a time, with a line under each.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "FAQs and long settings pages."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Content people need to see all at once."
+        },
+        {
+          "label": "Variants",
+          "text": "open: false, true. state: default, focus."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Each trigger is a button with aria-expanded; Enter and Space open it."
+        },
+        {
+          "label": "Code",
+          "text": "<Accordion type=\"single\" collapsible><AccordionItem value=\"a\"><AccordionTrigger>How do refunds work?</AccordionTrigger><AccordionContent>…</AccordionContent></AccordionItem></Accordion>"
+        }
+      ]
+    },
+    {
+      "name": "Collapsible",
+      "what": "One area that shows or hides more content.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Show more rows, advanced options."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Several sections (use Accordion)."
+        },
+        {
+          "label": "Variants",
+          "text": "open: false, true."
+        },
+        {
+          "label": "Accessibility",
+          "text": "The trigger has a name and aria-expanded."
+        },
+        {
+          "label": "Code",
+          "text": "<Collapsible><CollapsibleTrigger>Show all</CollapsibleTrigger><CollapsibleContent>…</CollapsibleContent></Collapsible>"
+        }
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "what": "The path to the current page.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Deep pages, three levels or more."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Flat sites or as the main navigation."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "nav with aria-label=\"breadcrumb\"; the current page has aria-current=\"page\"."
+        },
+        {
+          "label": "Code",
+          "text": "<Breadcrumb><BreadcrumbList><BreadcrumbItem><BreadcrumbLink href=\"/\">Home</BreadcrumbLink></BreadcrumbItem><BreadcrumbSeparator /><BreadcrumbItem><BreadcrumbPage>Settings</BreadcrumbPage></BreadcrumbItem></BreadcrumbList></Breadcrumb>"
+        }
+      ]
+    },
+    {
+      "name": "Pagination",
+      "what": "Moves between pages of a long list.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Tables and search results with many pages."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Short lists or feeds (load more instead)."
+        },
+        {
+          "label": "Variants",
+          "text": "type: page, previous, next, ellipsis. active: false, true."
+        },
+        {
+          "label": "Accessibility",
+          "text": "nav with a name; the current page has aria-current=\"page\"."
+        },
+        {
+          "label": "Code",
+          "text": "<Pagination><PaginationContent><PaginationItem><PaginationPrevious href=\"#\" /></PaginationItem><PaginationItem><PaginationLink href=\"#\" isActive>2</PaginationLink></PaginationItem></PaginationContent></Pagination>"
+        }
+      ]
+    },
+    {
+      "name": "Table",
+      "what": "Rows and columns of data with a line under each row.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Lists people compare or scan: projects, invoices, users."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Page layout, or one column of items (use a list)."
+        },
+        {
+          "label": "Variants",
+          "text": "type: header, row. state: default, hover, selected."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Real table with header cells and a caption."
+        },
+        {
+          "label": "Code",
+          "text": "<Table><TableHeader><TableRow><TableHead>Project</TableHead></TableRow></TableHeader><TableBody><TableRow><TableCell>PRJ-2041</TableCell></TableRow></TableBody></Table>"
+        }
+      ]
+    },
+    {
+      "name": "Empty",
+      "what": "What to show when there is nothing yet: an icon, a title, a line of help and the next step.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Empty lists, first visits, no search results."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Errors (use Alert) or loading (use Skeleton)."
+        },
+        {
+          "label": "Variants",
+          "text": "outline: false, true."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Plain text and real buttons; the icon is decorative."
+        },
+        {
+          "label": "Code",
+          "text": "<Empty><EmptyHeader><EmptyMedia variant=\"icon\"><InboxIcon /></EmptyMedia><EmptyTitle>Nothing here yet</EmptyTitle></EmptyHeader><EmptyContent><Button>Create project</Button></EmptyContent></Empty>"
+        }
+      ]
+    },
+    {
+      "name": "Item",
+      "what": "One row in a list: a picture or icon, a title, a description and actions.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Files, people, settings rows, notifications."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Data people compare across columns (use Table)."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, outline, muted. size: default, sm."
+        },
+        {
+          "label": "Accessibility",
+          "text": "A list of items is a real list; each action button has a clear name."
+        },
+        {
+          "label": "Code",
+          "text": "<Item variant=\"outline\"><ItemMedia variant=\"icon\"><FileTextIcon /></ItemMedia><ItemContent><ItemTitle>Brand guidelines.pdf</ItemTitle></ItemContent><ItemActions><Button size=\"sm\" variant=\"outline\">Open</Button></ItemActions></Item>"
+        }
+      ]
+    },
+    {
+      "name": "Popover",
+      "what": "A small floating panel that opens from a button.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Quick settings, sharing, small forms."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Hints (use Tooltip) or anything long (use Dialog or Sheet)."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Focus moves into it when it opens; Esc closes it and returns focus."
+        },
+        {
+          "label": "Code",
+          "text": "<Popover><PopoverTrigger asChild><Button variant=\"outline\">Share</Button></PopoverTrigger><PopoverContent>…</PopoverContent></Popover>"
+        }
+      ]
+    },
+    {
+      "name": "Hover card",
+      "what": "A preview that appears when you hover a link, like a profile.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Extra detail about a person or link."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Anything people must see or click (touch screens cannot hover)."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Also opens on keyboard focus; nothing in it is required."
+        },
+        {
+          "label": "Code",
+          "text": "<HoverCard><HoverCardTrigger asChild><a href=\"#\">@alex</a></HoverCardTrigger><HoverCardContent>…</HoverCardContent></HoverCard>"
+        }
+      ]
+    },
+    {
+      "name": "Sheet",
+      "what": "A panel that slides in from the edge of the screen.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Editing a record without leaving the list, filters, navigation on phones."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Short questions (use Dialog)."
+        },
+        {
+          "label": "Variants",
+          "text": "side: right, left, bottom."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Traps focus while open; Esc closes it; it has a title."
+        },
+        {
+          "label": "Code",
+          "text": "<Sheet><SheetTrigger asChild><Button>Edit</Button></SheetTrigger><SheetContent side=\"right\"><SheetHeader><SheetTitle>Edit profile</SheetTitle></SheetHeader></SheetContent></Sheet>"
+        }
+      ]
+    },
+    {
+      "name": "Drawer",
+      "what": "A panel that slides up from the bottom, made for phones, with a handle to drag.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Phone menus and short tasks on small screens."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Desktop forms (use Dialog or Sheet)."
+        },
+        {
+          "label": "Variants",
+          "text": "One component, with editable text."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Has a title; can be closed with a button, not only by dragging."
+        },
+        {
+          "label": "Code",
+          "text": "<Drawer><DrawerTrigger asChild><Button>Set a goal</Button></DrawerTrigger><DrawerContent><DrawerHeader><DrawerTitle>Set a goal</DrawerTitle></DrawerHeader></DrawerContent></Drawer>"
+        }
+      ]
+    },
+    {
+      "name": "Alert dialog",
+      "what": "A dialog that must be answered: no close cross, only the two buttons.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Confirming something risky or that cannot be undone."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Everyday questions (use Dialog) or information (use Alert)."
+        },
+        {
+          "label": "Variants",
+          "text": "action: default, destructive."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Focus starts on Cancel; the title and description are read out."
+        },
+        {
+          "label": "Code",
+          "text": "<AlertDialog><AlertDialogTrigger asChild><Button variant=\"destructive\">Delete</Button></AlertDialogTrigger><AlertDialogContent><AlertDialogHeader><AlertDialogTitle>Delete this project?</AlertDialogTitle></AlertDialogHeader><AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction>Delete</AlertDialogAction></AlertDialogFooter></AlertDialogContent></AlertDialog>"
+        }
+      ]
+    },
+    {
+      "name": "Toast",
+      "what": "A short message in the corner that goes away by itself.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Confirming an action: saved, sent, copied."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Errors people must fix (use Alert) or long messages."
+        },
+        {
+          "label": "Variants",
+          "text": "type: default, success, error, warning, info, loading."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Announced politely to screen readers; stays while hovered; actions also work by keyboard."
+        },
+        {
+          "label": "Code",
+          "text": "toast.success(\"Changes saved\")"
+        }
+      ]
+    },
+    {
+      "name": "Dropdown menu",
+      "what": "A list of actions that opens from a button.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Account menus, row actions, \"more\" buttons."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Picking a value for a form (use Select or Combobox)."
+        },
+        {
+          "label": "Variants",
+          "text": "variant: default, destructive. state: default, highlighted, disabled."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Arrow keys move, Enter picks, Esc closes; the trigger says it opens a menu."
+        },
+        {
+          "label": "Code",
+          "text": "<DropdownMenu><DropdownMenuTrigger asChild><Button variant=\"outline\">Account</Button></DropdownMenuTrigger><DropdownMenuContent><DropdownMenuItem>Profile</DropdownMenuItem></DropdownMenuContent></DropdownMenu>"
+        }
+      ]
+    },
+    {
+      "name": "Command",
+      "what": "A search box with a list of actions or pages under it (the ⌘K menu).",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Quick search and keyboard power users."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "The only way to reach something."
+        },
+        {
+          "label": "Variants",
+          "text": "state: default, highlighted, disabled. selected: false, true."
+        },
+        {
+          "label": "Accessibility",
+          "text": "Typing filters; arrow keys move; Enter runs the highlighted item."
+        },
+        {
+          "label": "Code",
+          "text": "<Command><CommandInput placeholder=\"Type a command or search…\" /><CommandList><CommandGroup heading=\"Suggestions\"><CommandItem>New project</CommandItem></CommandGroup></CommandList></Command>"
+        }
+      ]
+    },
+    {
+      "name": "Combobox",
+      "what": "A select you can type into to filter.",
+      "sections": [
+        {
+          "label": "Use it for",
+          "text": "Long lists of options: cities, people, tags."
+        },
+        {
+          "label": "Don’t use it for",
+          "text": "Short lists (use Select or Radio group)."
+        },
+        {
+          "label": "Variants",
+          "text": "filled: false, true."
+        },
+        {
+          "label": "Accessibility",
+          "text": "role=\"combobox\" with the list linked; the chosen item has a tick and is announced."
+        },
+        {
+          "label": "Code",
+          "text": "<Combobox options={cities} value={city} onChange={setCity} placeholder=\"Choose a city…\" />"
         }
       ]
     }
